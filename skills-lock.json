@@ -1,6 +1,11 @@
 {
   "version": 1,
   "skills": {
+    "expo-app-design": {
+      "source": "skillcreatorai/ai-agent-skills",
+      "sourceType": "github",
+      "computedHash": "983609a2f22a1d088f654bbea7b4cdcad9d0d11cf8665af5ba179c224ddf23cf"
+    },
     "migrate-nativewind-to-uniwind": {
       "source": "uni-stack/uniwind",
       "sourceType": "github",
