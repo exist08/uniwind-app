@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "migrate-nativewind-to-uniwind": {
+      "source": "uni-stack/uniwind",
+      "sourceType": "github",
+      "computedHash": "b4744b2223872aa2ea542c6f2dedf79893f7797decec348109a8278c05cb9ef2"
+    }
+  }
+}
